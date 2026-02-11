@@ -1,0 +1,5 @@
+{
+  "base_url": "https://api.koios.rest/api/v1",
+  "api_key": "YOUR_KOIOS_API_KEY",
+  "api_key_header": "api-key"
+}

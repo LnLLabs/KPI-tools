@@ -1,0 +1,2 @@
+start_utc,end_utc,block_count,tx_count,tx_with_plutus_count,redeemer_count,cpu_units_consumed,mem_units_consumed,cpu_units_available,mem_units_available,cpu_percent_of_available,mem_percent_of_available,availability_estimation
+2026-01-01T12:00:00+00:00,2026-01-02T12:00:00+00:00,0,0,0,0,0,0,0,0,,,no-blocks-in-range
